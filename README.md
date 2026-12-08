@@ -2,6 +2,16 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## React Router setup
+
+To add React Router to this project, run this command from the project directory.
+
+```sh
+npm install react-router
+```
+
+Wrap `<App />` in `<BrowserRouter>` from `react-router` in `src/index.js`, then run `npm start`.
+
 ## Available Scripts
 
 In the project directory, you can run:
