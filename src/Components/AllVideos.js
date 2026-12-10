@@ -1,9 +1,7 @@
 
-import VIDEOS from "./../videos.json"
-
-const GetAllVideos = () => {
+const GetAllVideos = ({videos}) => {
     return (
-        VIDEOS.map(video => {
+        videos.map(video => {
             return (
                 <>
                     <a target="_blank" rel="noopener noreferrer" href={ video.url }>
@@ -12,10 +10,8 @@ const GetAllVideos = () => {
                     </a>
                 </>
                 )
-
         })
     )
-
 };
 
 export default GetAllVideos

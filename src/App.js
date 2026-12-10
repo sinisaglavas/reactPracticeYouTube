@@ -1,4 +1,3 @@
-import AllVideos from "./Components/AllVideos";
 import {BrowserRouter, Route, Routes} from "react-router";
 import Home from "./Components/Pages/Home";
 import Video from "./Components/Video";
